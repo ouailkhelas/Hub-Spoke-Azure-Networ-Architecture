@@ -1,11 +1,8 @@
 # Quick Reference Guide
 
 ```bash
-# 1. Get subscription ID
 az account list --query "[].id" -o tsv
 
-# 2. Edit terraform.tfvars
-# Set: subscription_id = "your-id-here"
 nano terraform/terraform.tfvars
 
 # 3. Deploy
@@ -13,8 +10,6 @@ cd terraform
 terraform init
 terraform apply
 
-
-### Connect to VMs
 
 ```bash
 # SSH to VM 1
